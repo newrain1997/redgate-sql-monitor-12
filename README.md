@@ -66,3 +66,4 @@ History retention is configurable in the data settings, with longer windows cons
 Redgate and SQL Monitor are trademarks of Redgate Software Ltd. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Redgate.
 
 <!-- m:7540fdc32d -->
+
